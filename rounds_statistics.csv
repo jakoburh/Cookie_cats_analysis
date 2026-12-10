@@ -1,0 +1,5 @@
+"time_played","number_of_players","min_rounds","max_rounds","average_rounds","median_rounds","Q1","Q3","IQR"
+Missed days 1 and 7,46437,0,981,11.8673,6.0,2.0,14.0,12.0
+Played day 1 and missed day 7,26971,0,2640,49.8616,32.0,16.0,61.0,45.0
+Played on days 1 and 7,13182,0,2961,187.043,130.0,67.0,240.0,173.0
+Missed day 1 and played day 7,3599,0,49854,88.0317,45.0,19.0,95.0,76.0
